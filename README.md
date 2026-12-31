@@ -1,92 +1,115 @@
-<h1 align="center">Hi 👋, I'm Himanshu Kumar</h1>
-<h3 align="center">Full-Stack Developer (MERN / Next.js / Node) | DevOps Enthusiast</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/abdhimanshu/">
-    <img src="https://img.shields.io/badge/LinkedIn-Himanshu Kumar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+# Himanshu Kumar
+### Backend Engineering · Distributed Systems · Cloud & DevOps
 
----
+**Software developer by experience · Computer science educator by profession · Engineer by curiosity**
 
-## 🚀 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdhimanshu/)
+[![GitHub](https://img.shields.io/badge/GitHub-Prince5653-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Prince5653)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/2611abdprince17/)
+[![Email](https://img.shields.io/badge/Email-Say%20Hello-374151?style=flat-square&logo=gmail&logoColor=white)](mailto:2611abdprince17@gmail.com)
 
-- 💻 Full-Stack Developer with **11+ months of experience**
-- ⚛️ Skilled in **React, Next.js, Node.js, Express**
-- 🗄️ Databases: **MongoDB, PostgreSQL, MySQL**
-- 🐳 Learning **DevOps** (Docker, CI/CD, GitHub Actions, Deployments)
-- ☁️ Strong interest in **cloud architecture + scalable backend systems**
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## The short version
 
-### **Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-0EA5E9?style=for-the-badge&logo=tailwindcss&logoColor=white)
+I'm **Himanshu**, an Assistant Professor in Computer Science & Technology at **Dayananda Sagar University**, with previous full-stack development experience and an **M.Tech in Computer Science from NIT Hamirpur**.
 
-### **Backend**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens)
+I enjoy working where **backend systems, networking, distributed computing, and practical engineering** meet. My master's research explored DNS security through anomaly detection and cryptographic verification.
 
-### **Databases**
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+I'm actively strengthening my **Java, backend engineering, system design, and cloud-native development** skills while building software and solving algorithmic problems.
 
-### **DevOps & Tools**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## Engineering interests
+
+| Area | What I focus on |
+| :--- | :--- |
+| **Backend development** | REST APIs, authentication, data modelling, clean architecture |
+| **Distributed systems** | Caching, communication, fault tolerance, system design |
+| **Networking & security** | DNS, resolver security, network protocols |
+| **Cloud & DevOps** | Linux, containers, deployment automation, observability |
+| **Applied AI** | Practical ML/LLM integrations and trustworthy systems |
+
+## Tools I've worked with
+
+**Languages:** Java · JavaScript · SQL · C++
+
+**Backend & web:** Node.js · Express · React · Next.js · REST APIs
+
+**Data:** MySQL · MongoDB · PostgreSQL
+
+**Developer workflow:** Linux · Git · GitHub · Postman
+
+**Currently deepening:** Spring Boot · Docker · AWS · CI/CD · Redis · Kafka · system design
+
+> I prefer a small number of well-engineered, documented projects over a long list of buzzwords.
+
+## Selected public repositories
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Course Selling App](https://github.com/Prince5653/COURSE-SELLING-APP)
+A JavaScript application project exploring end-to-end web development.
+
+[Explore the repository](https://github.com/Prince5653/COURSE-SELLING-APP)
+
+</td>
+<td width="50%" valign="top">
+
+### [Cohort Web Development](https://github.com/Prince5653/cohort2.0_web_dev)
+Hands-on web development exercises and experiments.
+
+[Explore the repository](https://github.com/Prince5653/cohort2.0_web_dev)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Todo App](https://github.com/Prince5653/TODO-App)
+A smaller application demonstrating core implementation work.
+
+[Explore the repository](https://github.com/Prince5653/TODO-App)
+
+</td>
+<td width="50%" valign="top">
+
+### [Amazon Landing Page](https://github.com/Prince5653/Amazon-landing-page)
+Frontend practice focused on layout and interface construction.
+
+[Explore the repository](https://github.com/Prince5653/Amazon-landing-page)
+
+</td>
+</tr>
+</table>
+
+## What I'm building toward
+
+- **Production-minded backend systems:** reliable APIs, databases, testing and deployment.
+- **Network security engineering:** connecting DNS research with practical implementations.
+- **AI-powered applications:** evaluating useful, verifiable AI features beyond a demo.
+- **Consistent problem solving:** a 45-day Striver DSA challenge starting **January 1, 2027**, with a target of four problems daily.
+
+## Activity & progress
+
+<div align="center">
+
+![GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=Prince5653&theme=github-compact&hide_border=true)
+
+</div>
+
+*Progress is measured in useful commits, reproducible projects, and problems understood—not just a green contribution grid.*
 
 ---
 
-## 📈 GitHub Stats
+<div align="center">
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prince5653&show_icons=true&theme=tokyonight" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Prince5653&theme=tokyonight" />
-</p>
+**Open to connecting with engineers, maintainers and teams working on backend, cloud and distributed systems.**
 
----
+[LinkedIn](https://www.linkedin.com/in/abdhimanshu/) · [GitHub](https://github.com/Prince5653) · [LeetCode](https://leetcode.com/u/2611abdprince17/) · [Email](mailto:2611abdprince17@gmail.com)
 
-## 🚀 Featured Projects
-
-### 🔥 **1. Full-Stack E-Commerce (MERN + Next.js)**
-- Authentication, admin panel, product management, payments  
-- Built with clean architecture + backend validations  
-  
-
----
-
-### ⚡ **2. Realtime Chat App (Node + Socket.io + Redis)**  
-- Seen/unseen messages, online status, typing indicator  
-- Dockerized & scalable  
-  
-
----
-
-### 📊 **3. Advanced Backend API (Node + PostgreSQL)**  
-- Authentication, RBAC, pagination, caching, logging  
-- Production-ready folder structure  
-
----
-
-## 🌐 Connect With Me  
-<p align="left">
-  <a href="https://www.linkedin.com/in/abdhimanshu/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin" />
-  </a>  
-</p>
-
----
-
-⭐ **If you like my work, consider giving a star ⭐ to my projects!**
+</div>
